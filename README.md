@@ -3,7 +3,7 @@ Final year mechanical engineering project investigating the hydrodynamic respons
 ## Software Requirements
 
 - MATLAB R2025b
-- No additional toolboxes required (if true)
+- No additional toolboxes required
 
 The project was developed and tested using MATLAB R2025b.
 ## Project Structure
